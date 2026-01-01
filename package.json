@@ -1,0 +1,29 @@
+{
+  "name": "bonkmap-scraper",
+  "version": "1.0.0",
+  "description": "AI-powered race data scraper for trail running events",
+  "type": "module",
+  "scripts": {
+    "start": "npx tsx src/index.ts",
+    "scrape": "npx tsx src/index.ts"
+  },
+  "keywords": [
+    "trail-running",
+    "utmb",
+    "race-scraper",
+    "gpx",
+    "aid-stations",
+    "ultramarathon"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.52.0",
+    "playwright": "^1.49.0",
+    "fast-xml-parser": "^4.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0",
+    "tsx": "^4.19.0"
+  }
+}
